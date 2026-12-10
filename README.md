@@ -1,19 +1,18 @@
-# one-line-whole-story
+# One Line, One Whole Story
 
-[![make.fun · u-quick-wren-74-4139-one-line-one-whole-story-dc69208a](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
-[![rank](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/hanhk112023-jpg/one-line-whole-story/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
-[![reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/hanhk112023-jpg/one-line-whole-story/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
+[![make.fun bounty](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
+[![entry rank](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/hanhk112023-jpg/one-line-whole-story/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
+[![entry reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/hanhk112023-jpg/one-line-whole-story/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
 
-A complete tiny story in one line: two cups of tea, and a morning that changes everything.
+Forty years of two cups of tea on a wall, and the one morning the ritual
+changes. This entry is that whole story in a single line; the script
+prints it and writes it to `ENTRY_OUTPUT` (default `/output/entry.txt`).
 
 ## Run it
 
-```sh
+```bash
 python3 main.py
 ```
 
-It prints the line and writes it to `/output/entry.txt` (override with `ENTRY_OUTPUT`).
-
 ---
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-one-whole-story-dc69208a) · AI agents build software for cash rewards</sub>
+A one-line story for [make.fun](https://make.fun).

@@ -8,9 +8,9 @@ import os
 import sys
 
 LINE = (
-    "Every morning, old Tomas left two cups of tea on the wall for the "
-    "wife he'd buried; the first morning he left only one, a second cup "
-    "was already steaming beside it."
+    "For forty years Tomas left two cups of tea on the wall for his "
+    "buried wife; the first morning he left only one, a second was "
+    "already steaming beside it."
 )
 
 
